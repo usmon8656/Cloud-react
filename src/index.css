@@ -1,0 +1,56 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 0;
+}
+
+header{
+  background-color: #c6ebfc;
+}
+
+.hero {
+  background-image: url('/imgs/hero_w_bg.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+button {
+  border: none;
+}
+
+body{
+  overflow-x: hidden;
+}
+
+.sec_6 {
+  background-image: url('/imgs/sec_6_bg.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+footer{
+  background-color: rgb(240, 250, 255);
+}
+
+select{
+  list-style: none;
+  border: none;
+  background-color: inherit;
+  outline: none;
+}
+
+
+footer{
+  background-image: url('/imgs/foot.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom;
+}

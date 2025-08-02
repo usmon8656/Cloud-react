@@ -1,0 +1,480 @@
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav_menu {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 40px;
+}
+
+nav ul a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+nav ul a:hover {
+  color: #03A9F4;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.btns hr {
+  height: 25px;
+  width: 2px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.btns button {
+  cursor: pointer;
+  padding: 10px 18px;
+  border-radius: 5px;
+  background-color: #FF9800;
+  color: white;
+  border: none;
+}
+
+.btns i {
+  cursor: pointer;
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 20px;
+}
+
+.btns p {
+  cursor: pointer;
+}
+
+.hero_1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero_img {
+  width: 50%;
+}
+
+.hero_img img {
+  width: 128.5%;
+}
+
+.hero_info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: rgba(0, 0, 0, 0.84);
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero_info p {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.learn_more {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.learn_more button {
+  padding: 10px 18px;
+  border-radius: 5px;
+  background-color: #03A9F4;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+}
+
+.learn_more p {
+  color: #01579B;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hero_2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 80px;
+  padding-top: 100px;
+}
+
+.hero_2 hr {
+  width: 2px;
+  height: 40px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 42px;
+}
+
+.hero_2 p {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.hero_2 .card:hover h2 {
+  color: #03A9F4;
+}
+
+.hero_2 .card:hover p {
+  color: #E65100;
+}
+
+.hero_2 .card {
+  cursor: pointer;
+}
+
+.hero_3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero_3_img {
+  padding: 60px 40px;
+  width: 80%;
+}
+
+.hero_3_img img {
+  width: 100%;
+}
+
+.sec_1 .container {
+  max-width: 800px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 0;
+}
+
+.sec_2 .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 80px;
+}
+
+.sec_2_info {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 5px;
+}
+
+.sec_2_info p {
+  font-size: 12px;
+  font-weight: 600;
+  color: #01579B;
+}
+
+h3 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sec_2 .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 31%;
+}
+
+.sec_2 .card img {
+  margin-bottom: 45px;
+}
+
+.sec_2 .card p {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.841);
+  margin-top: 16px;
+  width: 80%;
+}
+
+.sec_3 .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+}
+
+.sec_3 .img {
+  margin-left: 190px;
+}
+
+.sec_3 .sec_info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sec_3 .sec_info p {
+  font-size: 12px;
+  font-weight: 600;
+  color: #01579B;
+}
+
+h3 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.sec_3 .sec_info span {
+  width: 600px;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+.sec_3 .sec_info button {
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 5px;
+  color: white;
+  background-color: #03A9F4;
+  padding: 10px;
+}
+
+.sec_4 .container {
+  flex-direction: row-reverse;
+  justify-content: center;
+}
+
+.sec_3.sec_4 .container {
+  gap: 0;
+}
+
+.sec_3.sec_4 .img {
+  margin-left: 0;
+}
+
+.sec_5 {
+  background-image: url('/imgs/sec_5_bg.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.sec_5 .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.sec_5 span {
+  font-size: 22px;
+  font-weight: 400;
+  margin-top: 26px;
+}
+
+.sec_6 .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  height: 690px;
+}
+
+.sec_6_1 span {
+  font-size: 48px;
+  font-weight: 600;
+  color: #01579B;
+}
+
+.sec_6_1 p {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.sec_6_2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.sec_6_2 span {
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.sec_6_2 button {
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px 30px;
+  border-radius: 5px;
+  background-color: #FF9800;
+  color: white;
+}
+
+footer .container {
+  margin-top: -60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 200px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.logo p {
+  width: 285px;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+.menus {
+  display: flex;
+  gap: 45px;
+}
+
+.menus ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.menus ul a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.781);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.social {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.icons span {
+  background-color: rgba(0, 0, 0, 0.08);
+  border-radius: 50%;
+  padding: 10px;
+  color: #03A9F4;
+}
+
+.social button {
+  display: flex;
+  align-items: center;
+  border: solid 1px black;
+  border-radius: 5px;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: inherit;
+}
+
+.social button select {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.social button i {
+  font-size: 20px;
+  color: #03A9F4;
+}
+
+
+
+
+
+/* ==================== dark mode ===================== */
+
+
+.app.active header {
+  background-color: #01579B;
+}
+
+.app.active .hero {
+  background-image: url('/imgs/dddd.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.app.active ul a,
+.app.active nav p, 
+.app.active h1,
+.app.active .hero_info p,
+.app.active h2,
+.app.active .hero_2,
+.app.active section,
+.app.active .sec_2 .card p,
+.app.active footer {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.app.active section,
+.app.active main{
+  background-color: #303030;
+}
+
+.app.active .sec_2 .sec_2_info p,
+.app.active .sec_6_1 span
+.app.active footer .social .icons i,
+.app.active footer .menus p{
+  color: #B3E5FC;
+
+}
+
+.app.active footer {
+  background-color: #575757;
+}
